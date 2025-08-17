@@ -1,0 +1,67 @@
+[
+  {
+    "id": "prod-001",
+    "name": "Carnes Premium Angus",
+    "description": "Lomo liso y cortes seleccionados de Carne Angus, ideal para parrillas.",
+    "priceRetail": 799,
+    "priceSupplier": 650,
+    "priceEmployee": 700,
+    "imageUrl": "src/assets/img/Cabecera.jpg",
+    "availableForDelivery": true,
+    "stock": 150,
+    "category": "Carnes Rojas",
+    "brand": "Angus Select"
+  },
+  {
+    "id": "prod-002",
+    "name": "Truto Entero de Pollo",
+    "description": "Truto de pollo fresco, de la marca Super Pollo, ideal para asados o guisos.",
+    "priceRetail": 1499,
+    "priceSupplier": 1200,
+    "priceEmployee": 1300,
+    "imageUrl": "src/assets/img/truto.png",
+    "availableForDelivery": true,
+    "stock": 300,
+    "category": "Aves",
+    "brand": "Super Pollo"
+  },
+  {
+    "id": "prod-003",
+    "name": "Queso Fresco de Cabra Santa Emilia",
+    "description": "Queso fresco artesanal de cabra, suave y cremoso, perfecto para ensaladas o picoteos.",
+    "priceRetail": 129,
+    "priceSupplier": 100,
+    "priceEmployee": 110,
+    "imageUrl": "src/assets/img/queso.png",
+    "availableForDelivery": false,
+    "stock": 80,
+    "category": "Lácteos",
+    "brand": "Santa Emilia"
+  },
+  {
+    "id": "prod-004",
+    "name": "Pan Amasado Artesanal",
+    "description": "Pan fresco, horneado diariamente, con receta tradicional.",
+    "priceRetail": 850,
+    "priceSupplier": 700,
+    "priceEmployee": 750,
+    "imageUrl": "src/assets/img/pan.png",
+    "availableForDelivery": true,
+    "stock": 200,
+    "category": "Panadería",
+    "brand": "La Panera"
+  },
+  {
+    "id": "prod-005",
+    "name": "Leche Descremada Loncoleche",
+    "description": "Leche descremada UHT, enriquecida con vitaminas A y D.",
+    "priceRetail": 990,
+    "priceSupplier": 850,
+    "priceEmployee": 900,
+    "imageUrl": "src/assets/img/leche.png",
+    "availableForDelivery": true,
+    "stock": 500,
+    "category": "Lácteos",
+    "brand": "Loncoleche"
+  }
+]
